@@ -30,7 +30,7 @@ Cyber Security Student | Frontend Developer | Security Enthusiast
 
 💼 LinkedIn: www.linkedin.com/in/paragpatel-soc
 
-📧 Email: **YOUR_EMAIL_HERE**
+📧 Email: **paragpateld1020@gmail.com**
 
 ---
 
@@ -118,6 +118,8 @@ Supports
 - 🔒 Secure Cryptographic Operations
 - 🧩 Clean & Modular Architecture
 - 💼 Internship Project for Pinnacle Labs
+
+---
 
 # ⚙️ Tech Stack
 
