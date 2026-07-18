@@ -28,7 +28,7 @@ Cyber Security Student | Frontend Developer | Security Enthusiast
 
 🌐 GitHub: https://github.com/parag1020
 
-💼 LinkedIn: https://www.linkedin.com/in/parag-patel-9593742a7
+💼 LinkedIn: www.linkedin.com/in/paragpatel-soc
 
 📧 Email: **YOUR_EMAIL_HERE**
 
