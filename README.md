@@ -103,55 +103,21 @@ Supports
 
 ---
 
-# 🖼 Screenshots
+# 🚀 Project Highlights
 
-## Welcome Screen
-
-```
-screenshots/welcome.png
-```
-
----
-
-## Dashboard
-
-```
-screenshots/dashboard.png
-```
-
----
-
-## AES Encryption
-
-```
-screenshots/aes.png
-```
-
----
-
-## RSA Encryption
-
-```
-screenshots/rsa.png
-```
-
----
-
-## DES Encryption
-
-```
-screenshots/des.png
-```
-
----
-
-## Hash Generator
-
-```
-screenshots/hash.png
-```
-
----
+- 🔐 AES Encryption
+- 🔒 DES Encryption
+- 🔑 RSA Encryption
+- 🛡️ Multiple Hashing Algorithms
+- 📦 Base64 Encoder & Decoder
+- 🎨 Premium Modern UI/UX
+- 🌙 Multiple Themes
+- ⚡ Smooth Animations
+- 📱 Responsive Layout
+- 🚀 Fast Performance
+- 🔒 Secure Cryptographic Operations
+- 🧩 Clean & Modular Architecture
+- 💼 Internship Project for Pinnacle Labs
 
 # ⚙️ Tech Stack
 
