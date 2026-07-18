@@ -1,0 +1,126 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&family=Share+Tech+Mono&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  --font-retro: "Share Tech Mono", monospace;
+}
+
+@layer utilities {
+  /* Glowing Neon Accents */
+  .glow-green {
+    box-shadow: 0 0 15px rgba(0, 230, 118, 0.25);
+  }
+  .glow-green-lg {
+    box-shadow: 0 0 30px rgba(0, 230, 118, 0.4);
+  }
+  .glow-blue {
+    box-shadow: 0 0 15px rgba(59, 130, 246, 0.25);
+  }
+  .glow-purple {
+    box-shadow: 0 0 15px rgba(168, 85, 247, 0.35);
+  }
+  
+  /* Glassmorphism glass card */
+  .glass-panel {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+  }
+  
+  .glass-panel-dark {
+    background: rgba(10, 16, 29, 0.6);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+  }
+
+  /* CRT Terminal Screen Scanline Overlay */
+  .crt-screen::before {
+    content: " ";
+    display: block;
+    position: absolute;
+    top: 0; left: 0; bottom: 0; right: 0;
+    background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.25) 50%), linear-gradient(90deg, rgba(255, 0, 0, 0.06), rgba(0, 255, 0, 0.02), rgba(0, 0, 255, 0.06));
+    z-index: 99;
+    background-size: 100% 4px, 6px 100%;
+    pointer-events: none;
+  }
+  
+  .crt-flicker {
+    animation: textFlicker 0.15s infinite;
+  }
+  
+  /* Grid & Matrix Animations */
+  .grid-bg-overlay {
+    background-image: 
+      linear-gradient(to right, rgba(0, 230, 118, 0.04) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(0, 230, 118, 0.04) 1px, transparent 1px);
+    background-size: 32px 32px;
+  }
+
+  .grid-bg-overlay-blue {
+    background-image: 
+      linear-gradient(to right, rgba(59, 130, 246, 0.04) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(59, 130, 246, 0.04) 1px, transparent 1px);
+    background-size: 32px 32px;
+  }
+
+  .grid-bg-overlay-purple {
+    background-image: 
+      linear-gradient(to right, rgba(168, 85, 247, 0.04) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(168, 85, 247, 0.04) 1px, transparent 1px);
+    background-size: 32px 32px;
+  }
+
+  .moving-gradient-text {
+    background: linear-gradient(to right, #00E676, #00C853, #00B0FF, #00E676);
+    background-size: 300% auto;
+    animation: gradientShift 4s linear infinite;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  /* Matrix scan effect */
+  .matrix-scanner {
+    background: linear-gradient(180deg, transparent, rgba(0, 230, 118, 0.2) 50%, transparent);
+    animation: scanAnimation 4s ease-in-out infinite;
+  }
+}
+
+/* Keyframes */
+@keyframes textFlicker {
+  0% { opacity: 0.98; }
+  50% { opacity: 1; }
+  100% { opacity: 0.99; }
+}
+
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes scanAnimation {
+  0% { transform: translateY(-100%); }
+  100% { transform: translateY(100%); }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(11, 18, 32, 0.3);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.15);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 230, 118, 0.3);
+}

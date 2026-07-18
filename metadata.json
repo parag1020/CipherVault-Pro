@@ -1,0 +1,6 @@
+{
+  "name": "CipherVault PRO",
+  "description": "Professional cryptographic utility, encryption/decryption suite, and security auditing dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
